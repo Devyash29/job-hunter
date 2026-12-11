@@ -1,6 +1,336 @@
 {
- "updated": "2026-12-11T04:56:40Z",
+ "updated": "2026-12-11T22:35:54Z",
  "jobs": [
+  {
+   "id": "an-account-executive-german-speaking-fully-remote-netherlands-378505",
+   "title": "Account Executive - German Speaking (Fully Remote)",
+   "company": "Soracom",
+   "location": "Netherlands (remote)",
+   "url": "https://www.arbeitnow.nl/jobs/companies/soracom/account-executive-german-speaking-fully-remote-netherlands-378505",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": "  About Soracom   At Soracom, our mission is  Making Things Happen for a world that works together . We believe technologies such as connectivity, cloud and AI have the power to transform industries, enable innovation, and help businesses solve real-world challenges. From startups launching their fi",
+   "kind": "other",
+   "score": 3,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-account-executive-german-speaking-fully-remote-germany-259713",
+   "title": "Account Executive - German Speaking (Fully Remote)",
+   "company": "Soracom",
+   "location": "Germany (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/soracom/account-executive-german-speaking-fully-remote-germany-259713",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": "  About Soracom   At Soracom, our mission is  Making Things Happen for a world that works together . We believe technologies such as connectivity, cloud and AI have the power to transform industries, enable innovation, and help businesses solve real-world challenges. From startups launching their fi",
+   "kind": "other",
+   "score": 3,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-devops-engineer-munich-486939",
+   "title": "DevOps Engineer (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "location": "Munich (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-486939",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Werde Teil unseres Teams \n Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) \n  Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabei arbeitest du eigenständig und en",
+   "kind": "other",
+   "score": 2,
+   "lang": "de-required",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+   "title": "(ISTQB) Softwaretester / QA Engineer / Test Engineering Manager • Web-Fokus • Remote (D/AT) *",
+   "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+   "location": "Berlin (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können.  Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen. Der erste Einsatz ist in einem laufenden Projekt bei einem Energieversorger vorgesehen",
+   "kind": "other",
+   "score": 1,
+   "lang": "de-required",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-devops-engineer-munich-167817",
+   "title": "DevOps Engineer (m/f/d)",
+   "company": "Alphapet Ventures GmbH",
+   "location": "Munich (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-167817",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Join our team \n Permanent, full-time, remote in Germany (or Munich) \n  Your contribution to more healthy bowls   .   Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with developers and our warehouses in Lei",
+   "kind": "other",
+   "score": 1,
+   "lang": "en",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-remote-community-lead-multiple-langs-172703",
+   "title": "Community Lead | Multiple Langs",
+   "company": "LILT (Production)",
+   "location": "Remote (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-community-lead-multiple-langs-172703",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " ABOUT THE OPPORTUNITY  LILT is building speech and language datasets for AI in five languages: Balochi, Guarani, Luxembourgish, Turkmen and Uyghur. We are looking for Community Leads who are active in these language communities to help connect speakers with paid recording and transcription work.  A",
+   "kind": "other",
+   "score": 1,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-ai-project-manager-munich-143467",
+   "title": "AI & Project Manager (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "location": "Munich (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-143467",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Werde Teil unseres Teams \n Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder München) \n  Von der Chance zur Automation: Dein Impact für gesunde Tiernahrung.  Hinter jeder unserer Premium-Marken stehen Teams, die täglich Kampagnen planen, Inhalte erstellen und Ergebnisse ",
+   "kind": "other",
+   "score": 1,
+   "lang": "de-required",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-hr-teamassistentin-payroll-transformationsprojekt-zurich-48564",
+   "title": "HR-Teamassistent:in (Payroll-Transformationsprojekt)",
+   "company": "Coopers Group AG",
+   "location": "Zürich (remote)",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/hr-teamassistentin-payroll-transformationsprojekt-zurich-48564",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " ................  Für unseren Kunden in  Zürich  (remote), suchen wir eine:n erfahrene:n, motivierte:n und aufgeschlossene:n  HR-Teamassistent:in für Payroll-Transformationsprojekt.    Deine Aufgaben:    Unterstützung des HR-Teams bei der Umsetzung eines umfassenden Payroll-Transformationsprojekts ",
+   "kind": "other",
+   "score": 1,
+   "lang": "de-required",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-remote-client-delivery-lead-payments-388396",
+   "title": "Client Delivery Lead - Payments",
+   "company": "Kraken",
+   "location": "Remote (remote)",
+   "url": "https://www.arbeitnow.nl/jobs/companies/kraken/remote-client-delivery-lead-payments-388396",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Help us use technology to make a big green dent in the universe!    Kraken   powers some of the most innovative global developments in energy.  We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intell",
+   "kind": "other",
+   "score": 1,
+   "lang": "en",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-bausoftware-consultant-trainer-kassel-109991",
+   "title": "Bausoftware-Consultant & Trainer (m/w/d)",
+   "company": "promosie GmbH",
+   "location": "Kassel",
+   "url": "https://www.arbeitnow.com/jobs/companies/promosie-gmbh/bausoftware-consultant-trainer-kassel-109991",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Du möchtest Bausoftware nicht nur erklären, sondern sie so einführen, dass sie im Projektalltag funktioniert? Bei promosie begleitest du Bau- und Infrastrukturteams beim Einsatz von RIB iTWO und RIB 4.0: von der Anforderung bis zum Training der Anwender.  Deine Aufgaben    Du analysierst Prozesse i",
+   "kind": "other",
+   "score": 1,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-social-media-manager-schwerpunkt-meta-ads-performance-marketing-berlin-462401",
+   "title": "Social Media Manager (m/w/d) – Schwerpunkt Meta Ads & Performance Marketing",
+   "company": "Horn Druck & Verlag KG",
+   "location": "Berlin (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/horn-druck-verlag-kg/social-media-manager-schwerpunkt-meta-ads-performance-marketing-berlin-462401",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": " Über die Horn Druck & Verlag KG  Die Horn Druck & Verlag KG ist ein traditionsreiches, seit 1986 bestehendes Unternehmen mit Fokussierung auf die Fitness- und Gesundheitsbranche. Wir beraten unsere Kunden innovativ, kreativ und individuell mit maßgeschneiderten Marketinglösungen.  Deine Aufgaben im",
+   "kind": "other",
+   "score": 1,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-20293-2396222-S",
+   "title": "Werkstudent Produktion (all genders)",
+   "company": "Kappa optronics GmbH",
+   "location": "37073, Göttingen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20293-2396222-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Wirtschaftsingenieur/in",
+   "kind": "werkstudent",
+   "score": 0,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-10001-1004146767-S",
+   "title": "Ergotherapeut (m/w/d) – ab 4.010 € brutto, Verpflegungsgeld & Fahrgeld",
+   "company": "RAN Fachpersonal GmbH",
+   "location": "Kassel, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004146767-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Ergotherapeut/in",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-15537-JOB-581753-S",
+   "title": "AlltagsbegleiterIn/Betreuungsmitarbeitende (all Genders) ...",
+   "company": "G & G Pflegedienst GmbH",
+   "location": "34292, Ahnatal",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-581753-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Altenpflegehelfer/in",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-10001-1004144711-S",
+   "title": "Minijob Botenfahrer",
+   "company": "Einhorn-Apotheke am Stern e.K.",
+   "location": "34225, Baunatal",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144711-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Botenfahrer/in",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-10000-1209009189-S",
+   "title": "Küchenmitarbeiter*in (m/w/d)",
+   "company": "ZV DW Schwalm-Eder-Kreis",
+   "location": "34576, Homberg (Efze)",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209009189-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Helfer/in - Küche",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "unknown",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-12608-1475560-10309-1-S",
+   "title": "Aushilfe / Minijob Reinigung (m/w/d)",
+   "company": "REWE Markt GmbH ZwNL Nord",
+   "location": "37170, Uslar",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1475560-10309-1-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Helfer/in - Reinigung",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-10001-1000841143-S",
+   "title": "Staubflüsterer im Zweipersonenhaushalt gesucht!",
+   "company": "",
+   "location": "36251, Bad Hersfeld",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000841143-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Helfer/in - Reinigung",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-20403-208448392-S",
+   "title": "Aushilfe (w/m/d)",
+   "company": "GALERIA S.à r.l. & Co. KG Nordrhein-Westfalen - Verwaltung",
+   "location": "34117, Kassel, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20403-208448392-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Helfer/in - Verkauf",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-20403-208444712-S",
+   "title": "Aushilfe (w/m/d)",
+   "company": "GALERIA S.à r.l. & Co. KG Nordrhein-Westfalen - Verwaltung",
+   "location": "37073, Göttingen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20403-208444712-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Helfer/in - Verkauf",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "ba-19220-e7c818ebfe614ba4-S",
+   "title": "Studentenjob im Verkauf Teilzeit (m/w/d)",
+   "company": "Lidl Dienstleistung GmbH & Co. KG",
+   "location": "34466, Wolfhagen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-e7c818ebfe614ba4-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-11",
+   "text": "Helfer/in - Verkauf",
+   "kind": "werkstudent",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
+  {
+   "id": "an-remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-308865",
+   "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+   "company": "Kevin Kehr",
+   "location": "Homeoffice (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-308865",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "text": "  Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg in ein Trainee-Programm.    Diese Rolle",
+   "kind": "werkstudent",
+   "score": 0,
+   "lang": "de-required",
+   "first_seen": "2026-12-11T22:35:54Z",
+   "last_seen": "2026-12-11T22:35:54Z"
+  },
   {
    "id": "an-remote-marketing-manager-fertility-27265",
    "title": "Marketing Manager, Fertility",
@@ -29,7 +359,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-12-11T04:56:40Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-technical-product-manager-393388",
@@ -119,7 +449,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-11T04:56:40Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-1e5c5974e468ebee-S",
@@ -134,7 +464,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-11T04:56:40Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-werkstudent-in-wirtschaftsinformatik-remote-frankfurt-am-main-288632",
@@ -149,7 +479,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-11T04:56:40Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-werkstudent-customer-support-erneuerbare-energien-glatten-284167",
@@ -224,7 +554,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-10T11:54:07Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-15537-JOB-664875-S",
@@ -239,7 +569,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-10T11:54:07Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12951-a1bc4e3d-99ba-4ac8--S",
@@ -254,7 +584,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-10T11:54:07Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-kundenservice-telefonie-homeoffice-remote-wurzburg-7158",
@@ -494,7 +824,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10000-1208976791-S",
@@ -509,7 +839,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-16287-tmstr718008_1-S",
@@ -554,7 +884,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-13635-b587e3a1_JB5298483-S",
@@ -569,7 +899,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-439045",
@@ -749,7 +1079,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004125921-S",
@@ -764,7 +1094,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-17039-k58956.4185-S",
@@ -779,7 +1109,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-20441-2394440-S",
@@ -794,7 +1124,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12787-275255081226-S",
@@ -824,7 +1154,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004126952-S",
@@ -839,7 +1169,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-13103-26514_JB5316655-S",
@@ -854,7 +1184,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-founder-associate-intern-berlin-325768",
@@ -1019,7 +1349,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-07T17:46:42Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-17039-k58956.3833-S",
@@ -1034,7 +1364,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-07T17:46:42Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004121794-S",
@@ -1049,7 +1379,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-07T17:46:42Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
@@ -1439,7 +1769,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-04T20:01:09Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037",
@@ -1649,7 +1979,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-04T09:21:30Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12608-1473736-25205-1-S",
@@ -1664,7 +1994,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-04T09:21:30Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12951-5ec335ba-5aaa-4ba9--S",
@@ -1679,7 +2009,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-04T09:21:30Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12811-2391612-S",
@@ -1799,7 +2129,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004105450-S",
@@ -1814,7 +2144,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-15537-JOB-880234-S",
@@ -1829,7 +2159,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-15537-JOB-880211-S",
@@ -1844,7 +2174,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-15537-JOB-880206-S",
@@ -1859,7 +2189,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-15537-JOB-880237-S",
@@ -1874,7 +2204,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004102376-S",
@@ -1904,7 +2234,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004101973-S",
@@ -1919,7 +2249,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004101937-S",
@@ -1964,7 +2294,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12811-2390577-S",
@@ -1979,7 +2309,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-0c8e91d827467be9-S",
@@ -1994,7 +2324,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-video-content-creator-beauty-hautpflege-minijob-cologne-40286",
@@ -2204,7 +2534,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-02T09:40:44Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-f3bd51e2e5bba266-S",
@@ -2219,7 +2549,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-02T09:40:44Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-25dde4b24a9b05f4-S",
@@ -2234,7 +2564,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-02T09:40:44Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-werkstudent-content-marketing-berlin-187189",
@@ -2294,7 +2624,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-12-01T08:02:06Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-praktikant-influencer-marketing-aachen-253286",
@@ -2369,7 +2699,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-01T08:02:06Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-rox-student-talent-pool-werkstudent-in-oder-praktikant-in-fur-digital-health-projekt-remote-berlin-239842",
@@ -2414,7 +2744,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-11-30T17:39:53Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-werkstudent-telefonvertrieb-b2c-outbound-follow-ups-berlin-358157",
@@ -3104,7 +3434,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-28T00:47:56Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-sip-connectivity-specialist-all-genders-berlin-16521",
@@ -3224,7 +3554,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-27T15:45:14Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-16287-tmstr714213_1-S",
@@ -3419,7 +3749,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-26T15:56:36Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1000773901-S",
@@ -3449,7 +3779,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-26T15:56:36Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-pflichtpraktikum-content-management-seo-in-teilzeit-remote-oder-hybrid-munich-300524",
@@ -3524,7 +3854,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-26T01:15:29Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-protocol-software-engineer-funkprotokolle-berlin-221372",
@@ -3599,7 +3929,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-11959-109403-S",
@@ -3644,7 +3974,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1001785622-S",
@@ -3659,7 +3989,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-13947-00009d190f4001-S",
@@ -3674,7 +4004,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-14087-488RCU575Q3X87D1-S",
@@ -3689,7 +4019,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-telefonist-auf-minijob-basis-homeoffice-berlin-490405",
@@ -3944,7 +4274,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-24T16:39:42Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-werkstudentin-grafikdesign-berlin-19344",
@@ -4094,7 +4424,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-23T16:43:49Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12951-5d685ac0-dc64-4289--S",
@@ -4109,7 +4439,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-23T16:43:49Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-java-entwicklerin-java-developer-backend-munster-85293",
@@ -4289,7 +4619,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-22T13:43:19Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-21175-NN9CMDEEVWRU2IR1-S",
@@ -4304,7 +4634,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-22T13:43:19Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-209646",
@@ -4409,7 +4739,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-21T13:50:16Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-forward-deployed-ai-engineer-birmingham-377104",
@@ -4619,7 +4949,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-20T14:31:54Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004049641-S",
@@ -4664,7 +4994,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-20T14:31:54Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-16088-3154752_4105491-S",
@@ -4679,7 +5009,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-20T14:31:54Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-ee90c055922191c3-S",
@@ -4694,7 +5024,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-20T14:31:54Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-14340-498076283-S",
@@ -4799,7 +5129,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-19T23:59:06Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1004043973-S",
@@ -4949,7 +5279,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-19T14:51:23Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-werkstudent-grafikdesign-homeoffice-flexible-arbeitszeiten-berlin-168079",
@@ -5279,7 +5609,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-18T14:43:52Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-18989-984518478-S",
@@ -5504,7 +5834,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-11-17T15:04:06Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-performance-marketer-meta-ads-ai-creative-strategy-e-commerce-online-marketing-cologne-452856",
@@ -5639,7 +5969,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-17T01:14:16Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-marketing-intern-affiliate-digital-marketing-berlin-494406",
@@ -5834,7 +6164,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-16T14:10:50Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10000-1208677505-S",
@@ -5849,7 +6179,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-16T14:10:50Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1003528482-S",
@@ -5864,7 +6194,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-16T14:10:50Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-werkstudent-seo-product-marketing-100-remote-berlin-351971",
@@ -5939,7 +6269,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-15T13:05:34Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-18279-137-6287-012ec-S",
@@ -6044,7 +6374,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-14T12:39:05Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-enterprise-account-executive-fr-bnl-se-berlin-165357",
@@ -6284,7 +6614,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-13T13:33:59Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-13183-7474-KORIAN2-S",
@@ -6299,7 +6629,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-13T13:33:59Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-16971-459197715-S",
@@ -6554,7 +6884,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-12T14:09:45Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-20018-0068694613-S",
@@ -6584,7 +6914,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-12T14:09:45Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-15939-BB-633348-7878-2901-S",
@@ -6614,7 +6944,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-12T14:09:45Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-remote-account-executive-french-speaking-berlin-108723",
@@ -6752,36 +7082,6 @@
    "last_seen": "2026-11-12T14:09:45Z"
   },
   {
-   "id": "an-remote-business-analytics-architect-372446",
-   "title": "Business Analytics Architect",
-   "company": "Muckrack",
-   "location": "Remote (remote)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/muckrack/remote-business-analytics-architect-372446",
-   "source": "Arbeitnow",
-   "posted": "2026-11-11",
-   "text": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Muck Rack is trusted by thousands of organizations around the world to understand how their brands show up across news, social media and AI-generated answers.&lt;/p&gt;\n&lt;p&gt;Our AI-powered platform connects the entire PR workflow in one place, ",
-   "kind": "other",
-   "score": 2,
-   "lang": "unknown",
-   "first_seen": "2026-11-11T13:06:53Z",
-   "last_seen": "2026-11-11T13:06:53Z"
-  },
-  {
-   "id": "an-c-software-engineer-united-kingdom-398275",
-   "title": "C++ Software Engineer",
-   "company": "Reactive Markets",
-   "location": "Remote (remote)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/c-software-engineer-united-kingdom-398275",
-   "source": "Arbeitnow",
-   "posted": "2026-11-11",
-   "text": "  C++ Software Engineer    Remote (UK-based) | Full-Time      About Us   Reactive Markets is the  2026 OTC Trading Platform of the Year  (  Risk.net  ). Our network handles over $75 billion in daily trading volumes across FX, Equities, and Cryptocurrency, connecting 60+ of the world's leading liquid",
-   "kind": "other",
-   "score": 2,
-   "lang": "en",
-   "first_seen": "2026-11-11T13:06:53Z",
-   "last_seen": "2026-11-11T13:06:53Z"
-  },
-  {
    "id": "an-co-founder-coo-gesucht-fur-corporate-philanthropy-plattform-dusseldorf-remote-berlin-182842",
    "title": "Co-Founder & COO (m/w/d) gesucht für Corporate Philanthropy Plattform | Düsseldorf/Remote",
    "company": "Bonoboo GmbH",
@@ -6869,7 +7169,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-11T13:06:53Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-da591f427d28e434-S",
@@ -6884,7 +7184,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-11T13:06:53Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "an-praktikant-human-resources-personal-remote-berlin-447873",
@@ -6932,36 +7232,6 @@
    "last_seen": "2026-11-13T13:33:59Z"
   },
   {
-   "id": "an-remote-technical-quality-assurance-manager-bromley-326507",
-   "title": "Technical Quality Assurance Manager",
-   "company": "Bromcom Computers Plc",
-   "location": "Remote job (remote)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-technical-quality-assurance-manager-bromley-326507",
-   "source": "Arbeitnow",
-   "posted": "2026-11-10",
-   "text": " The Technical QA Manager is responsible for the technical direction, governance and continual improvement of quality engineering across the organisation’s delivery areas.  The role defines and maintains the overarching test strategy and ensures that quality engineering practices are practical, risk",
-   "kind": "other",
-   "score": 2,
-   "lang": "unknown",
-   "first_seen": "2026-11-10T22:37:40Z",
-   "last_seen": "2026-11-11T13:06:53Z"
-  },
-  {
-   "id": "an-remote-strategic-customer-success-manager-16718",
-   "title": "Strategic Customer Success Manager",
-   "company": "Spring Health",
-   "location": "Remote (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-strategic-customer-success-manager-16718",
-   "source": "Arbeitnow",
-   "posted": "2026-11-10",
-   "text": "  Our mission: eliminating every barrier to mental health.   Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around the person, so care can continue through every job",
-   "kind": "other",
-   "score": 1,
-   "lang": "unknown",
-   "first_seen": "2026-11-10T22:37:40Z",
-   "last_seen": "2026-11-11T13:06:53Z"
-  },
-  {
    "id": "an-pega-spezialist-als-lead-business-amp-system-architect-76037-winterthur-205331",
    "title": "PEGA Spezialist als Lead Business &amp; System Architect (76037)",
    "company": "IQ Plus AG",
@@ -6990,36 +7260,6 @@
    "lang": "de-required",
    "first_seen": "2026-11-10T22:37:40Z",
    "last_seen": "2026-11-13T13:33:59Z"
-  },
-  {
-   "id": "an-junior-sap-ewm-berater-testkoordinator-freelance-berlin-136075",
-   "title": "Junior SAP EWM Berater & Testkoordinator (Freelance)",
-   "company": "Sidekick Network GmbH & Co. KG",
-   "location": "Berlin (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/junior-sap-ewm-berater-testkoordinator-freelance-berlin-136075",
-   "source": "Arbeitnow",
-   "posted": "2026-11-10",
-   "text": " Für unseren internationalen Kunden aus der Diagnostikbranche suchen wir einen motivierten Junior SAP EWM Berater & Testkoordinator zur Unterstützung eines globalen Warehouse-Transformationsprojekts.  Der Schwerpunkt liegt auf der Unterstützung bei SAP EWM-Anforderungen, der operativen Testkoordinat",
-   "kind": "other",
-   "score": 1,
-   "lang": "unknown",
-   "first_seen": "2026-11-10T22:37:40Z",
-   "last_seen": "2026-11-11T13:06:53Z"
-  },
-  {
-   "id": "an-unpaid-internship-growth-marketer-social-media-intern-mandatory-or-voluntary-internship-berlin-499542",
-   "title": "(Unpaid internship) Marketing and Sales Intern (m/f/d): Mandatory or Voluntary Internship",
-   "company": "IndieKidz GmbH",
-   "location": "Berlin (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-growth-marketer-social-media-intern-mandatory-or-voluntary-internship-berlin-499542",
-   "source": "Arbeitnow",
-   "posted": "2026-11-11",
-   "text": "  About IndieKidz   IndieKidz GmbH is a Berlin-based startup building Occibo, an AI-powered platform that helps authors, illustrators, parents, and teachers create, design, and publish children's books. We are a small, international team, and we are looking for someone who can show the world what Oc",
-   "kind": "internship",
-   "score": 1,
-   "lang": "en",
-   "first_seen": "2026-11-10T22:37:40Z",
-   "last_seen": "2026-11-11T13:06:53Z"
   },
   {
    "id": "ba-10001-1003994654-S",
@@ -7229,7 +7469,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-07T12:01:36Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-8c85f872e413d918-S",
@@ -7259,7 +7499,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-06T22:29:11Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12787-273590061126-S",
@@ -7304,7 +7544,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-06T13:23:44Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-13947-00009d18f50001-S",
@@ -7334,7 +7574,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-06T13:23:44Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-3222685c0dfd2b8e-S",
@@ -7349,7 +7589,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-06T13:23:44Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-17033-0068605755-S",
@@ -7514,7 +7754,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-03T13:10:47Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-95b38df760808b87-S",
@@ -7529,7 +7769,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-03T13:10:47Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-a56f02a3c4d2ee94-S",
@@ -7664,7 +7904,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-22cdc87bb695b6d4-S",
@@ -7679,7 +7919,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-c822add48634de71-S",
@@ -7709,7 +7949,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-bb6ed3f15733174d-S",
@@ -7724,7 +7964,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-d4c3943fd68bd5b9-S",
@@ -7739,7 +7979,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-acc77752935fc4d7-S",
@@ -7754,7 +7994,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-c0183b91d461142d-S",
@@ -7769,7 +8009,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-a8b390bc3ae79930-S",
@@ -7784,7 +8024,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-55c0b0b676219851-S",
@@ -7799,7 +8039,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-f4de1f1648990d85-S",
@@ -7814,7 +8054,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-3c6939412c8d6886-S",
@@ -8012,21 +8252,6 @@
    "last_seen": "2026-11-26T15:56:36Z"
   },
   {
-   "id": "ba-12951-1a3e0b3b-51b7-4727--S",
-   "title": "Reinigungskraft (m/w/d)",
-   "company": "ISD Immobilien Service Deutschland",
-   "location": "33165, Lichtenau, Westfalen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-1a3e0b3b-51b7-4727--S",
-   "source": "Bundesagentur",
-   "posted": "2026-10-29",
-   "text": "Helfer/in - Reinigung",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de",
-   "first_seen": "2026-10-27T11:12:37Z",
-   "last_seen": "2026-11-11T13:06:53Z"
-  },
-  {
    "id": "ba-19220-e2e02a2f949a4272-S",
    "title": "Studentenjob im Verkauf Teilzeit (m/w/d)",
    "company": "Lidl Dienstleistung GmbH & Co. KG",
@@ -8039,7 +8264,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-27T11:12:37Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-d1f51043925595ac-S",
@@ -8054,7 +8279,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-27T11:12:37Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1003880812-S",
@@ -8159,7 +8384,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-23T10:38:54Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10000-1208386349-S",
@@ -8264,7 +8489,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-21T10:45:52Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-f386226d28c2f313-S",
@@ -8279,7 +8504,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-21T10:45:52Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-b63e33fd997dbdda-S",
@@ -8294,7 +8519,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-21T10:45:52Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12456-1620421-1-S",
@@ -8339,7 +8564,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-20T10:33:31Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1003880650-S",
@@ -8444,7 +8669,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-19T11:27:26Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12608-1461421-10438-1-S",
@@ -8489,7 +8714,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-16T10:17:01Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1003041744-S",
@@ -8654,7 +8879,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-09T12:13:22Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1001382921-S",
@@ -8684,7 +8909,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-07T12:13:25Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-12951-b2557ea9-77b0-4504--S",
@@ -8699,7 +8924,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-05T12:54:25Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10000-1207206512-S",
@@ -8729,7 +8954,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-03T09:33:12Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-19220-ddceb7cff1d70db3-S",
@@ -8744,7 +8969,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-03T09:33:12Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1003697231-S",
@@ -8789,7 +9014,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-10-03T09:22:35Z",
-   "last_seen": "2026-12-11T04:56:40Z"
+   "last_seen": "2026-12-11T22:35:54Z"
   },
   {
    "id": "ba-10001-1003064344-S",
