@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-25T22:16:09Z",
+ "updated": "2026-12-26T03:41:12Z",
  "jobs": [
+  {
+   "id": "an-remote-new-business-account-executive-dach-51484",
+   "title": "New Business Account Executive - DACH",
+   "company": "gitlab",
+   "location": "Remote (remote)",
+   "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "text": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+   "kind": "other",
+   "score": 3,
+   "lang": "unknown",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
+  {
+   "id": "an-remote-sr-data-platform-engineer-448429",
+   "title": "Sr Data Platform Engineer",
+   "company": "dataiku",
+   "location": "Remote (remote)",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "text": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestrati",
+   "kind": "other",
+   "score": 3,
+   "lang": "en",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
+  {
+   "id": "an-remote-sr-data-platform-engineer-440338",
+   "title": "Sr Data Platform Engineer",
+   "company": "dataiku",
+   "location": "Remote (remote)",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "text": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestrati",
+   "kind": "other",
+   "score": 3,
+   "lang": "en",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
+  {
+   "id": "an-devops-engineer-w-m-remote-134332",
+   "title": "DevOps Engineer W/M (remote) 🇪🇺",
+   "company": "Pennylane SAS",
+   "location": "Remote (remote)",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "text": " Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)?  Are you looking for a work environment that values trust, proactivity, and autonomy?  Are our  Engineering principles  aligned with your vision?  Then Pennylane is the right place f",
+   "kind": "other",
+   "score": 2,
+   "lang": "en",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
+  {
+   "id": "ba-10001-1004200714-S",
+   "title": "Logopäde (m/w/d) ab 4010 € brutto + VMA und Fahrgeld",
+   "company": "RAN Fachpersonal GmbH",
+   "location": "Kassel, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004200714-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-26",
+   "text": "Logopäde/Logopädin",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "de",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
+  {
+   "id": "ba-10001-1004200577-S",
+   "title": "Ergotherapeut (m/w/d) – ab 4.010 € brutto, Verpflegungsgeld & Fahrgeld",
+   "company": "RAN Fachpersonal GmbH",
+   "location": "Kassel, Hessen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004200577-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-26",
+   "text": "Ergotherapeut/in",
+   "kind": "minijob",
+   "score": 0,
+   "lang": "unknown",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
+  {
+   "id": "ba-15356-44652743-1225-S",
+   "title": "Werkstudent Digital Service Education & Learning Systems (d/w/m)",
+   "company": "Ottobock SE & Co. KGaA",
+   "location": "37115, Duderstadt, Niedersachsen",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15356-44652743-1225-S",
+   "source": "Bundesagentur",
+   "posted": "2026-12-26",
+   "text": "E-Learning-Autor/in",
+   "kind": "werkstudent",
+   "score": 0,
+   "lang": "unknown",
+   "first_seen": "2026-12-26T03:41:12Z",
+   "last_seen": "2026-12-26T03:41:12Z"
+  },
   {
    "id": "an-remote-enterprise-account-executive-fr-bnl-se-berlin-265826",
    "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
@@ -14,7 +119,7 @@
    "score": 3,
    "lang": "unknown",
    "first_seen": "2026-12-25T22:16:09Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-enterprise-account-executive-uki-nordics-berlin-275978",
@@ -29,7 +134,7 @@
    "score": 3,
    "lang": "unknown",
    "first_seen": "2026-12-25T22:16:09Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-ai-solution-architect-nurnberg-mittelfranken-68916",
@@ -44,7 +149,7 @@
    "score": 1,
    "lang": "de-required",
    "first_seen": "2026-12-25T22:16:09Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-founder-associate-intern-ai-first-startup-zurich-432965",
@@ -59,7 +164,7 @@
    "score": 0,
    "lang": "en",
    "first_seen": "2026-12-25T22:16:09Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
@@ -74,7 +179,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-12-24T22:17:56Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-data-engineer-paris-60367",
@@ -89,7 +194,7 @@
    "score": 1,
    "lang": "en",
    "first_seen": "2026-12-24T22:17:56Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-test-automation-engineer-with-devops-skills-germany-91275",
@@ -104,7 +209,7 @@
    "score": 1,
    "lang": "en",
    "first_seen": "2026-12-24T12:54:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12518-INO8WE-JS8-S",
@@ -119,7 +224,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-24T12:54:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1478758-25205-1-S",
@@ -134,7 +239,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-24T12:54:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-ai-engineer-berlin-184216",
@@ -164,7 +269,7 @@
    "score": 1,
    "lang": "en",
    "first_seen": "2026-12-24T03:57:34Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
@@ -314,7 +419,7 @@
    "score": 2,
    "lang": "de-required",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-mitarbeiterin-gis-in-teilzeit-30-std-woche-berlin-28339",
@@ -389,7 +494,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004200538-S",
@@ -404,7 +509,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004200515-S",
@@ -419,7 +524,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1478417-8212-1-S",
@@ -434,7 +539,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1478418-8212-1-S",
@@ -449,7 +554,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-884150-S",
@@ -464,7 +569,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12951-6c92cba8-37db-4c58--S",
@@ -479,7 +584,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12951-0eb8be89-1837-49d9--S",
@@ -494,7 +599,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-23T12:50:18Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
@@ -554,7 +659,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-22T22:36:19Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-16971-504172170-S",
@@ -569,7 +674,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-22T22:36:19Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-ux-ui-designer-e-commerce-cro-berlin-95675",
@@ -599,7 +704,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-22T13:06:55Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-21175-T577P74UI69JE3C8-S",
@@ -614,7 +719,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-22T13:06:55Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-16971-504171599-S",
@@ -629,7 +734,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-22T13:06:55Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-werkstudent-recruiting-customer-support-berlin-23582",
@@ -764,7 +869,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004187320-S",
@@ -779,7 +884,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004187764-S",
@@ -809,7 +914,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1477645-96372-1-S",
@@ -824,7 +929,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004189607-S",
@@ -839,7 +944,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-18279-137-2221-ab88a-S",
@@ -854,7 +959,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12951-ec128c3c-2874-4600--S",
@@ -869,7 +974,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-21T13:43:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-founders-associate-pflichtpraktikum-all-genders-berlin-205972",
@@ -1574,7 +1679,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-12-18T11:43:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12951-e283d500-76f9-4178--S",
@@ -1604,7 +1709,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-18T11:43:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-69d7f1e71028bc74-S",
@@ -1619,7 +1724,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-18T11:43:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-a8c9b305cc87666b-S",
@@ -1634,7 +1739,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-18T11:43:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-ffe3740068675cc4-S",
@@ -1649,7 +1754,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-18T11:43:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-244122",
@@ -1739,7 +1844,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T21:35:34Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004177330-S",
@@ -1754,7 +1859,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T21:35:34Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004176242-S",
@@ -1769,7 +1874,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T21:35:34Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-werkstudent-in-mit-schwerpunkt-digitalisierung-prozessmanagement-kassel-136777",
@@ -1919,7 +2024,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T12:00:25Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1476909-90931-1-S",
@@ -1934,7 +2039,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T12:00:25Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1476910-90931-1-S",
@@ -2009,7 +2114,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T12:00:25Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1476924-24414-1-S",
@@ -2084,7 +2189,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T12:00:25Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1427826-10679-1-S",
@@ -2099,7 +2204,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T12:00:25Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1477024-18482-1-S",
@@ -2174,7 +2279,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-17T03:46:58Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
@@ -2324,7 +2429,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-16T20:30:50Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-882809-S",
@@ -2339,7 +2444,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-16T20:30:50Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10000-1209056291-S",
@@ -2354,7 +2459,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T20:30:50Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13640-JOB-882930-S",
@@ -2384,7 +2489,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T20:30:50Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13640-JOB-882929-S",
@@ -2399,7 +2504,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T20:30:50Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13635-dd00d0c0_JB5324616-S",
@@ -2414,7 +2519,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T20:30:50Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-praktikum-marketing-growth-cologne-265038",
@@ -2609,7 +2714,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T08:13:32Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1476647-28312-1-S",
@@ -2624,7 +2729,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T08:13:32Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12951-94933538-66d7-4450--S",
@@ -2639,7 +2744,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-16T08:13:32Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-operations-engineer-mit-schwerpunkt-monitoring-remote-berlin-276419",
@@ -2789,7 +2894,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004160622-S",
@@ -2804,7 +2909,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10000-1208304347-S",
@@ -2819,7 +2924,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-882685-S",
@@ -2864,7 +2969,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1476221-35124-1-S",
@@ -2879,7 +2984,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1476227-35124-1-S",
@@ -2894,7 +2999,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-16287-tmstr720405_2-S",
@@ -2909,7 +3014,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004104013-S",
@@ -2939,7 +3044,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-15T17:25:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12787-275554151226-S",
@@ -3074,7 +3179,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-14T23:46:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-882309-S",
@@ -3089,7 +3194,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T23:46:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15707-1663907-1-S",
@@ -3134,7 +3239,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T23:46:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1475840-10309-1-S",
@@ -3149,7 +3254,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T23:46:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1475848-10325-1-S",
@@ -3164,7 +3269,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T23:46:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004153994-S",
@@ -3179,7 +3284,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T23:46:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13103-26514_JB5322935-S",
@@ -3314,7 +3419,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T02:49:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1003313255-S",
@@ -3329,7 +3434,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T02:49:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1471419-10679-1-S",
@@ -3389,7 +3494,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T02:49:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1438452-8199-1-S",
@@ -3434,7 +3539,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T02:49:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1393399-10679-1-S",
@@ -3449,7 +3554,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T02:49:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004107626-S",
@@ -3524,7 +3629,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-14T02:49:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-web-developer-full-time-berlin-377627",
@@ -3884,7 +3989,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-11T22:35:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004146767-S",
@@ -3914,7 +4019,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-11T22:35:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004144711-S",
@@ -3944,7 +4049,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-11T22:35:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1475560-10309-1-S",
@@ -3959,7 +4064,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-11T22:35:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1000841143-S",
@@ -3989,7 +4094,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-11T22:35:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-20403-208444712-S",
@@ -4019,7 +4124,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-11T22:35:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-308865",
@@ -4259,7 +4364,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-10T11:54:07Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-664875-S",
@@ -4289,7 +4394,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-10T11:54:07Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-kundenservice-telefonie-homeoffice-remote-wurzburg-7158",
@@ -4529,7 +4634,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10000-1208976791-S",
@@ -4544,7 +4649,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-16287-tmstr718008_1-S",
@@ -4589,7 +4694,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-09T19:35:24Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13635-b587e3a1_JB5298483-S",
@@ -4799,7 +4904,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-17039-k58956.4185-S",
@@ -4814,7 +4919,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-20441-2394440-S",
@@ -4829,7 +4934,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12787-275255081226-S",
@@ -4859,7 +4964,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004126952-S",
@@ -4874,7 +4979,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-08T17:22:27Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13103-26514_JB5316655-S",
@@ -5054,7 +5159,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-07T17:46:42Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-17039-k58956.3833-S",
@@ -5474,7 +5579,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-04T20:01:09Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037",
@@ -5684,7 +5789,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-04T09:21:30Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12608-1473736-25205-1-S",
@@ -5834,7 +5939,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004105450-S",
@@ -5849,7 +5954,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-880234-S",
@@ -5909,7 +6014,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004102376-S",
@@ -5939,7 +6044,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004101973-S",
@@ -5954,7 +6059,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1004101937-S",
@@ -5999,7 +6104,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12811-2390577-S",
@@ -6014,7 +6119,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-0c8e91d827467be9-S",
@@ -6029,7 +6134,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-03T14:02:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-video-content-creator-beauty-hautpflege-minijob-cologne-40286",
@@ -6239,7 +6344,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-02T09:40:44Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-f3bd51e2e5bba266-S",
@@ -6254,7 +6359,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-02T09:40:44Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-25dde4b24a9b05f4-S",
@@ -6269,7 +6374,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-02T09:40:44Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-werkstudent-content-marketing-berlin-187189",
@@ -6329,7 +6434,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-12-01T08:02:06Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-praktikant-influencer-marketing-aachen-253286",
@@ -6404,7 +6509,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-12-01T08:02:06Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-rox-student-talent-pool-werkstudent-in-oder-praktikant-in-fur-digital-health-projekt-remote-berlin-239842",
@@ -6449,7 +6554,7 @@
    "score": 1,
    "lang": "unknown",
    "first_seen": "2026-11-30T17:39:53Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-remote-werkstudent-telefonvertrieb-b2c-outbound-follow-ups-berlin-358157",
@@ -7259,7 +7364,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-11-27T15:45:14Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-16287-tmstr714213_1-S",
@@ -7454,7 +7559,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-26T15:56:36Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1000773901-S",
@@ -7484,7 +7589,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-26T15:56:36Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "an-pflichtpraktikum-content-management-seo-in-teilzeit-remote-oder-hybrid-munich-300524",
@@ -7532,21 +7637,6 @@
    "last_seen": "2026-11-26T15:56:36Z"
   },
   {
-   "id": "an-remote-sr-data-platform-engineer-85741",
-   "title": "Sr Data Platform Engineer",
-   "company": "dataiku",
-   "location": "Remote (remote)",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-85741",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25",
-   "text": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://www.dataiku.com/?utm_source=newswire&amp;amp;utm_medium=press-release&amp;amp;utm_campaign=PlatformforAISuccess&quot; target=&quot;_blank&quot;&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestrati",
-   "kind": "other",
-   "score": 3,
-   "lang": "en",
-   "first_seen": "2026-11-26T01:15:29Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
    "id": "ba-15356-44596272-1125-S",
    "title": "Werkstudent Digital Service Education & Learning Systems (d/w/m)",
    "company": "Ottobock SE & Co. KGaA",
@@ -7560,66 +7650,6 @@
    "lang": "unknown",
    "first_seen": "2026-11-26T01:15:29Z",
    "last_seen": "2026-12-25T12:46:14Z"
-  },
-  {
-   "id": "an-protocol-software-engineer-funkprotokolle-berlin-221372",
-   "title": "Protocol Software Engineer (m/w/d) Funkprotokolle",
-   "company": "citema group GmbH",
-   "location": "Berlin (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/citema-group-gmbh/protocol-software-engineer-funkprotokolle-berlin-221372",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25",
-   "text": " Driving Digital Technologies.  Den digitalen Wandel begleiten und aktiv mitgestalten – unsere Mission bei citema. Mit unseren innovativen Ansätzen beraten und unterstützen wir unsere Kunden in den Technologiefeldern Cyber Security, KI und Blockchain. Ebenso gehört die Umsetzung system- und sicherhe",
-   "kind": "other",
-   "score": 10,
-   "lang": "en",
-   "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
-   "id": "an-growth-manager-b2b-neukundengewinnung-berlin-422835",
-   "title": "Growth Manager (m/w/d) – B2B-Neukundengewinnung",
-   "company": "fino kanzleidrive GmbH",
-   "location": "Berlin (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/fino-kanzleidrive-gmbh/growth-manager-b2b-neukundengewinnung-berlin-422835",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25",
-   "text": "  Werde Teil des KanzleiDrive-Teams und bring mit uns die Digitalisierung in Deutschlands Kanzleien voran.   KanzleiDrive ist die Plattform, auf der Steuerkanzleien und Wirtschaftsprüfer mit ihren Mandanten zusammenarbeiten – nahtlos verbunden mit DATEV. Von Kommunikation und Dokumentenaustausch übe",
-   "kind": "other",
-   "score": 1,
-   "lang": "de-required",
-   "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
-   "id": "an-full-stack-developer-paris-311610",
-   "title": "Full-stack Developer",
-   "company": "ADOMIK",
-   "location": "Paris (remote)",
-   "url": "https://www.arbeitnow.fr/jobs/companies/adomik/full-stack-developer-paris-311610",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25",
-   "text": " As a leading ad tech company, we help publishers thrive in an increasingly challenging and complex digital world dominated by GAFAs.  Our unique AI-based SaaS platform offers a range of products that help publishers optimize their revenue and operational efficiency.  Over 100 prestigious customers ",
-   "kind": "other",
-   "score": 1,
-   "lang": "en",
-   "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
-   "id": "an-remote-ai-solution-architect-nurnberg-mittelfranken-191672",
-   "title": "AI Solution Architect (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-191672",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25",
-   "text": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und E",
-   "kind": "other",
-   "score": 1,
-   "lang": "de-required",
-   "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-11-26T01:15:29Z"
   },
   {
    "id": "ba-10001-1004066027-S",
@@ -7679,7 +7709,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1001785622-S",
@@ -7727,21 +7757,6 @@
    "last_seen": "2026-12-24T22:17:56Z"
   },
   {
-   "id": "an-telefonist-auf-minijob-basis-homeoffice-berlin-490405",
-   "title": "Telefonist (m/w/d) auf Minijob Basis (Homeoffice)",
-   "company": "Beutler Saghari & Partner GmbH",
-   "location": "Berlin (remote)",
-   "url": "https://www.arbeitnow.com/jobs/companies/beutler-saghari-partner-gmbh/telefonist-auf-minijob-basis-homeoffice-berlin-490405",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25",
-   "text": " Für unser Researchteam suchen wir zum nächstmöglichen Zeitpunkt für 4 Tage/Woche in der Vormittagszeit (ca. 10:00- 12:30 Uhr) eine: \n  Telefonistin (m/w) auf Minijob Basis  \n Aufgaben \n \n Führen von Kurzinterviews \n Anbieten von interessanten Jobangeboten & beruflichen Perspektiven \n Vereinbarung v",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de-required",
-   "first_seen": "2026-11-25T16:22:29Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
    "id": "an-staff-product-engineer-saas-remote-amsterdam-176256",
    "title": "Staff Product Engineer ( SaaS / Remote )",
    "company": "Publitas.com B.V.",
@@ -7755,21 +7770,6 @@
    "lang": "en",
    "first_seen": "2026-11-24T16:39:42Z",
    "last_seen": "2026-11-27T15:45:14Z"
-  },
-  {
-   "id": "ba-12608-1470933-30156-1-S",
-   "title": "Aushilfe / Minijob Bereich Floristik (m/w/d)",
-   "company": "REWE Markt GmbH ZwNL Mitte",
-   "location": "34121, Kassel, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1470933-30156-1-S",
-   "source": "Bundesagentur",
-   "posted": "2026-11-24",
-   "text": "Florist/in",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de",
-   "first_seen": "2026-11-24T16:39:42Z",
-   "last_seen": "2026-11-26T01:15:29Z"
   },
   {
    "id": "ba-16088-3155363_4107001-S",
@@ -7814,7 +7814,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-23T16:43:49Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-21175-8LR1I7RM85ZSVI8A-S",
@@ -7859,7 +7859,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-21T13:50:16Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15537-JOB-812328-S",
@@ -7919,7 +7919,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-20T14:31:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-14340-498076283-S",
@@ -8219,7 +8219,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-13T13:33:59Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13183-7474-KORIAN2-S",
@@ -8234,7 +8234,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-13T13:33:59Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-15939-BB-633975-7878-6326-S",
@@ -8312,21 +8312,6 @@
    "last_seen": "2026-12-02T09:40:44Z"
   },
   {
-   "id": "ba-18213-jpmxc0huu3-S",
-   "title": "Pflegehelfer (Minijob)",
-   "company": "Residenz Ambiente Wohnen im Alter GmbH",
-   "location": "34125, Kassel, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18213-jpmxc0huu3-S",
-   "source": "Bundesagentur",
-   "posted": "2026-11-13",
-   "text": "Altenpflegehelfer/in",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de",
-   "first_seen": "2026-11-11T13:06:53Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
    "id": "ba-10001-1003995389-S",
    "title": "Reinigunskraft",
    "company": "Kevin-Dominic Götemann",
@@ -8354,7 +8339,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-11T13:06:53Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1003994654-S",
@@ -8432,21 +8417,6 @@
    "last_seen": "2026-12-07T04:58:30Z"
   },
   {
-   "id": "ba-13947-00009d18f4c001-S",
-   "title": "Minijob: Küchenkraft (m/w/d) für Kitas und Schulen Minijob",
-   "company": "Menüpartner B.V. & Co. KG",
-   "location": "37154, Northeim",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13947-00009d18f4c001-S",
-   "source": "Bundesagentur",
-   "posted": "2026-11-09",
-   "text": "Helfer/in - Küche",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de",
-   "first_seen": "2026-11-09T14:35:41Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
    "id": "ba-19220-2c322316cf7ca41c-S",
    "title": "Studentenjob im Verkauf Teilzeit (m/w/d)",
    "company": "Lidl Dienstleistung GmbH & Co. KG",
@@ -8474,7 +8444,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-07T12:01:36Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-8c85f872e413d918-S",
@@ -8549,7 +8519,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-06T13:23:44Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-13947-00009d18f50001-S",
@@ -8579,7 +8549,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-06T13:23:44Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-3222685c0dfd2b8e-S",
@@ -8594,7 +8564,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-06T13:23:44Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-17033-0068605755-S",
@@ -8744,7 +8714,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-11-03T13:10:47Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-a56f02a3c4d2ee94-S",
@@ -8789,7 +8759,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-22cdc87bb695b6d4-S",
@@ -8804,7 +8774,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-efdfdc5920d10596-S",
@@ -8819,7 +8789,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-bb6ed3f15733174d-S",
@@ -8834,7 +8804,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-d4c3943fd68bd5b9-S",
@@ -8849,7 +8819,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-acc77752935fc4d7-S",
@@ -8864,7 +8834,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-c0183b91d461142d-S",
@@ -8879,7 +8849,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-a8b390bc3ae79930-S",
@@ -8894,7 +8864,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-55c0b0b676219851-S",
@@ -8909,7 +8879,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-f4de1f1648990d85-S",
@@ -8924,7 +8894,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-31T11:22:20Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-3c6939412c8d6886-S",
@@ -9002,21 +8972,6 @@
    "last_seen": "2026-11-27T15:45:14Z"
   },
   {
-   "id": "ba-15537-JOB-868626-S",
-   "title": "Kaufmännische Fachkraft (m/w/d) Einrichtungsverwaltung u...",
-   "company": "Verbund sozialpädagogischer Kleingruppen e. V.",
-   "location": "34119, Kassel, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-868626-S",
-   "source": "Bundesagentur",
-   "posted": "2026-10-28",
-   "text": "Bürokaufmann/-frau",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "unknown",
-   "first_seen": "2026-10-28T11:46:26Z",
-   "last_seen": "2026-11-26T01:15:29Z"
-  },
-  {
    "id": "ba-15537-JOB-868451-S",
    "title": "Erzieher*in / Heilpädagog*in / Heilerziehungspfleger*in ...",
    "company": "VIVA Stiftung gGmbH",
@@ -9074,7 +9029,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-27T11:12:37Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-d1f51043925595ac-S",
@@ -9089,7 +9044,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-27T11:12:37Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1000218492-S",
@@ -9119,7 +9074,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-23T10:38:54Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-651d318bf3b26884-S",
@@ -9134,7 +9089,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-21T10:45:52Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-f386226d28c2f313-S",
@@ -9149,7 +9104,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-21T10:45:52Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-b63e33fd997dbdda-S",
@@ -9164,7 +9119,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-21T10:45:52Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-a09fc39b7a203e4a-S",
@@ -9179,7 +9134,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-20T10:33:31Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10000-1208329018-S",
@@ -9194,7 +9149,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-19T11:27:26Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1003866583-S",
@@ -9209,7 +9164,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-16T10:17:01Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-10001-1003829668-S",
@@ -9284,7 +9239,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-03T09:33:12Z",
-   "last_seen": "2026-12-25T22:16:09Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-ddceb7cff1d70db3-S",
@@ -9299,22 +9254,7 @@
    "score": 0,
    "lang": "de",
    "first_seen": "2026-10-03T09:33:12Z",
-   "last_seen": "2026-12-25T22:16:09Z"
-  },
-  {
-   "id": "ba-10001-1003697231-S",
-   "title": "Event- und Bühnenhelfer",
-   "company": "B&S Stagehands GmbH",
-   "location": "Kassel, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003697231-S",
-   "source": "Bundesagentur",
-   "posted": "2026-11-22",
-   "text": "Bühnenarbeiter/in",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de",
-   "first_seen": "2026-10-03T09:22:35Z",
-   "last_seen": "2026-11-26T01:15:29Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-12412-1e87d0af_JB4722879-S",
@@ -9329,22 +9269,7 @@
    "score": 0,
    "lang": "unknown",
    "first_seen": "2026-10-03T09:22:35Z",
-   "last_seen": "2026-12-25T22:16:09Z"
-  },
-  {
-   "id": "ba-10001-1003064344-S",
-   "title": "Event- und Bühnenhelfer",
-   "company": "B&S Stagehands GmbH",
-   "location": "Kassel, Hessen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003064344-S",
-   "source": "Bundesagentur",
-   "posted": "2026-11-22",
-   "text": "Bühnenarbeiter/in",
-   "kind": "minijob",
-   "score": 0,
-   "lang": "de",
-   "first_seen": "2026-10-03T09:22:35Z",
-   "last_seen": "2026-11-26T01:15:29Z"
+   "last_seen": "2026-12-26T03:41:12Z"
   },
   {
    "id": "ba-19220-84728dfa9759ea38-S",
